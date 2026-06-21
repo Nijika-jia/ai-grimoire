@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "name": "inaba-meguru",
+  "character": "因幡巡",
+  "work": "魔女的夜宴",
+  "aliases": ["因幡めぐる", "Inaba Meguru", "美咕噜", "巡巡", "めぐめぐ"],
+  "generated_at": "2026-06-19",
+  "research_started_at": "2026-06-19",
+  "research_completed_at": "2026-06-19",
+  "latest_source_checked_at": "2026-06-19",
+  "covered_until": {
+    "date": "2026-06-19",
+    "description": "截至该日期可检索到的公开资料和用户提供材料"
+  },
+  "covered_media": [
+    "《魔女的夜宴》PC初回版（2015.2.27）",
+    "《魔女的夜宴》Steam国际版"
+  ],
+  "not_covered": [
+    "2026-06-19 后发布的新剧情、新活动、新访谈、新设定修订",
+    "官方设定集",
+    "广播剧/Drama CD",
+    "ASMR音声作品",
+    "制作组访谈翻译"
+  ],
+  "source_count": 9,
+  "source_tiers": {
+    "high": 2,
+    "medium": 5,
+    "failed": 2
+  },
+  "quality_score": null,
+  "honesty_boundary": "资料检索完成于2026-06-19，覆盖《魔女的夜宴》PC版和Steam国际版主线剧情。表达标志中有部分推测未从游戏原文统计。未覆盖官方设定集、广播剧等衍生媒体。",
+  "csp_version": "1.0"
+}
